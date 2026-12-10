@@ -1,8 +1,6 @@
 class Routengine < Formula
   desc "Choose which network adapter each app uses (command-line version)"
   homepage "https://routengine.net"
-  # Said outright: from a name like routengine-1.2.3-linux-amd64.tar.gz Homebrew would guess "64".
-  version "@VERSION@"
   license "PolyForm-Noncommercial-1.0.0"
 
   livecheck do
@@ -25,10 +23,12 @@ class Routengine < Formula
   on_linux do
     on_arm do
       url "https://routengine.net/download/routengine-@VERSION@-linux-arm64.tar.gz"
+      version "@VERSION@" # from linux-arm64 in the name Homebrew would guess "64"
       sha256 "@SHA_LINUX_ARM64@"
     end
     on_intel do
       url "https://routengine.net/download/routengine-@VERSION@-linux-amd64.tar.gz"
+      version "@VERSION@" # from linux-amd64 in the name Homebrew would guess "64"
       sha256 "@SHA_LINUX_AMD64@"
     end
   end
