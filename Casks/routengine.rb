@@ -8,8 +8,8 @@ cask "routengine" do
   homepage "https://routengine.net"
 
   livecheck do
-    url "https://github.com/champdev-me/routengine/releases/latest"
-    strategy :github_latest
+    url "https://routengine.net/changelog.txt"
+    regex(/^##\s+v?(\d+(?:\.\d+)+)/i)
   end
 
   depends_on macos: :ventura

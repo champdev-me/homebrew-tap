@@ -25,7 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- Formula Casks; then echo "no change"; exit 0; fi
-          v=$(sed -n 's#.*/download/v\([0-9.]*\)/routengine-.*#\1#p' Formula/routengine.rb | head -1)
+          v=$(sed -n 's#.*/download/routengine-\([0-9.]*\)-mac.tar.gz.*#\1#p' Formula/routengine.rb | head -1)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add Formula Casks
