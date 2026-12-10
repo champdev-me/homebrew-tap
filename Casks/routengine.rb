@@ -1,6 +1,6 @@
 cask "routengine" do
-  version "1.2.3"
-  sha256 "46b81fd0222189bd3110e5228656c311bbdd07e3f40ee3ae346929852e9eb941"
+  version "1.2.4"
+  sha256 "8f4258732790bd0e577e9809a5290cfa03d9d3756e341b6ccce4e9ebc17cbfea"
 
   url "https://routengine.net/download/RoutEngine-#{version}.dmg"
   name "RoutEngine"
