@@ -1,6 +1,8 @@
 class Routengine < Formula
   desc "Choose which network adapter each app uses (command-line version)"
   homepage "https://routengine.net"
+  # Said outright: from a name like routengine-1.2.3-linux-amd64.tar.gz Homebrew would guess "64".
+  version "1.2.3"
   license "PolyForm-Noncommercial-1.0.0"
 
   livecheck do
